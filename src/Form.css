@@ -16,6 +16,7 @@ body{
   border-top:6px solid #673ab7;
   font-size:30px;
   margin-bottom:25px;
+  outline: none;
 }
 
 .question-card{
